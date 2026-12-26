@@ -57,8 +57,8 @@
   white-space: nowrap;
 }
 
-.ent-pill-neutral { background: #eef1f8; color: #39496b; }
-.ent-pill-info { background: #e6f0ff; color: #0b5bd3; }
+.ent-pill-neutral { background: #eef1f8; color: #27543f; }
+.ent-pill-info { background: #e3f4ea; color: #00784d; }
 .ent-pill-good { background: #e7f8ee; color: #1b7a45; }
 .ent-pill-warn { background: #fff4e0; color: #9a5b00; }
 .ent-pill-bad { background: #fdebec; color: #b4232f; }
@@ -98,7 +98,7 @@ a.ent-stat:hover {
 }
 
 .ent-stat-value {
-  color: #111827;
+  color: #091d14;
   font-size: 26px;
   font-weight: 900;
   font-variant-numeric: tabular-nums;
@@ -201,7 +201,7 @@ a.ent-stat:hover {
   flex-direction: column;
   gap: 8px;
   min-width: 0;
-  color: #5f6d7f;
+  color: #5c7264;
   font-size: 11px;
   font-weight: 900;
   letter-spacing: 0.6px;
@@ -213,7 +213,7 @@ a.ent-stat:hover {
 }
 
 .ent-field small {
-  color: #7182a0;
+  color: #678b78;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: normal;
@@ -227,7 +227,7 @@ a.ent-stat:hover {
   width: 100%;
   min-width: 0;
   padding: 10px 12px;
-  border: 1px solid #dbe3ee;
+  border: 1px solid #d9e6de;
   border-radius: 8px;
   background: #f9fafc;
   color: inherit;
@@ -329,7 +329,7 @@ a.ent-stat:hover {
 }
 
 .ent-callout.info {
-  border-color: #c9dcff;
+  border-color: #bee7d0;
   background: #f2f7ff;
 }
 
@@ -550,18 +550,18 @@ a.ent-stat:hover {
 :root[data-theme="dark"] .ent-field select,
 :root[data-theme="dark"] .ent-field textarea,
 :root[data-theme="dark"] .ent-input {
-  border-color: #2a3b52;
-  background: #0d1826;
-  color: #dbe4f0;
+  border-color: #244131;
+  background: #091c12;
+  color: #d9e7de;
 }
 
 :root[data-theme="dark"] .ent-field {
-  color: #93a4bd;
+  color: #8dab9a;
 }
 
 :root[data-theme="dark"] .ent-list li,
 :root[data-theme="dark"] .ent-line {
-  border-bottom-color: #1c2b3d;
+  border-bottom-color: #183022;
 }
 
 :root[data-theme="dark"] .ent-callout {
@@ -570,18 +570,18 @@ a.ent-stat:hover {
 }
 
 :root[data-theme="dark"] .ent-callout.info {
-  border-color: #1f3c66;
-  background: #0f2038;
+  border-color: #01492c;
+  background: #032717;
 }
 
-:root[data-theme="dark"] .ent-pill-neutral { background: #1f2c3d; color: #b7c4d8; }
-:root[data-theme="dark"] .ent-pill-info { background: #10294d; color: #8fbaff; }
+:root[data-theme="dark"] .ent-pill-neutral { background: #1b3124; color: #b2cabc; }
+:root[data-theme="dark"] .ent-pill-info { background: #00331d; color: #76cfa0; }
 :root[data-theme="dark"] .ent-pill-good { background: #0f2f1f; color: #7fd9a3; }
 :root[data-theme="dark"] .ent-pill-warn { background: #33260b; color: #f4c46b; }
 :root[data-theme="dark"] .ent-pill-bad { background: #3a1419; color: #f39aa4; }
 
 :root[data-theme="dark"] .ent-status-buttons button {
-  border-color: #2a3b52;
+  border-color: #244131;
 }
 
 /* Print: show only the document being printed. */
@@ -665,7 +665,7 @@ a.ent-stat:hover {
 
 .side-brand span {
   display: block;
-  color: #8095b1;
+  color: #7b9d88;
   font-size: 11px;
   font-weight: 700;
 }
@@ -676,7 +676,7 @@ a.ent-stat:hover {
   padding: 6px;
   border: 0;
   background: transparent;
-  color: #9fb0c7;
+  color: #9bb6a5;
   cursor: pointer;
 }
 
@@ -700,7 +700,7 @@ a.ent-stat:hover {
   border: 0;
   border-radius: 7px;
   background: transparent;
-  color: #9fb0c7;
+  color: #9bb6a5;
   font-size: 12px;
   font-weight: 800;
   cursor: pointer;
@@ -730,7 +730,7 @@ a.ent-stat:hover {
   gap: 10px;
   padding: 8px 10px;
   border-radius: 8px;
-  color: #9fb0c7;
+  color: #9bb6a5;
   font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
@@ -765,7 +765,7 @@ a.ent-stat:hover {
   border: 0;
   border-radius: 8px;
   background: transparent;
-  color: #8095b1;
+  color: #7b9d88;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -835,7 +835,7 @@ a.ent-stat:hover {
 }
 
 .side-user small {
-  color: #8095b1;
+  color: #7b9d88;
   font-size: 11px;
   font-weight: 700;
 }
@@ -864,7 +864,7 @@ a.ent-stat:hover {
   border: 0;
   border-radius: 8px;
   background: transparent;
-  color: #9fb0c7;
+  color: #9bb6a5;
   cursor: pointer;
 }
 
@@ -934,7 +934,7 @@ a.ent-stat:hover {
     inset: 0;
     display: block;
     border: 0;
-    background: rgba(3, 15, 30, 0.45);
+    background: rgba(1, 19, 8, 0.45);
   }
 }
 

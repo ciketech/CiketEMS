@@ -24,8 +24,8 @@ export function BrandMark() {
     <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <defs>
         <linearGradient id={gradId} x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#8ECBFF" />
-          <stop offset="1" stopColor="#0d79ff" />
+          <stop offset="0" stopColor="#91d7a8" />
+          <stop offset="1" stopColor="#009962" />
         </linearGradient>
       </defs>
       <path
